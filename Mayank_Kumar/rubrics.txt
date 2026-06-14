@@ -1,0 +1,30 @@
+﻿1. The submission contains exactly seven required website pages.
+2. The Home Page includes a navigation bar.
+3. The Home Page includes a hero section.
+4. The Home Page includes a featured challenge section.
+5. The Home Page includes an active challenges preview section.
+6. The Home Page includes a top players preview section.
+7. The Home Page includes a latest news preview section.
+8. The Home Page includes a call-to-action section.
+9. The Home Page includes a footer.
+10. The Challenges Page contains a search field.
+11. The Challenges Page contains a category filter.
+12. The Challenges Page contains a difficulty filter.
+13. Challenge cards display a challenge title.
+14. Challenge cards display a difficulty level.
+15. Challenge cards display reward points.
+16. Challenge cards display an end date.
+17. Challenge cards include an action button.
+18. Challenge data is loaded from challenges.json.
+19. The Challenge Details Page displays a full challenge description.
+20. The Challenge Details Page includes a participate button.
+21. The Leaderboard Page includes a ranking table.
+22. Leaderboard data is loaded from leaderboard.json.
+23. The ranking table includes a Rank column.
+24. The ranking table includes a Player Name column.
+25. The ranking table includes a Total Points column.
+26. The ranking table includes a Challenges Completed column.
+27. The Submit Score form validates the Player Name field when empty.
+28. The Submit Score form validates the Challenge Name field when empty.
+29. The Submit Score form validates the Score field when empty.
+30. The News & Updates Page loads article content from news.json.
